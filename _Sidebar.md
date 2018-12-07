@@ -1,1 +1,0 @@
-Old style "option 2" for developers
